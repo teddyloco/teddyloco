@@ -1,14 +1,12 @@
 # Teddy Loco
 
-I build open-source tools for people who write in English and Vietnamese.
+Mostly writing open-source tools for AI agents.
 
-### [unslop-text](https://github.com/teddyloco/unslop-text)
+Spending most of my time on two projects right now:
 
-A Python tool that flags generic phrasing across 9 writing genres. It runs locally without external dependencies.
+- [**deepsea-agent-memory**](https://github.com/teddyloco/deepsea-agent-memory) ([npm](https://www.npmjs.com/package/deepsea-memory)): local-first, encrypted SQLite memory for agents with signed citations and revision checks. Apache-2.0.
+- [**vibe-design-harness**](https://github.com/teddyloco/vibe-design-harness) ([npm](https://www.npmjs.com/package/vibe-design-harness)): offline UI/UX linter and MCP tooling for web and mobile apps. MIT.
 
-Here’s the kind of edit I like:
+I prefer minimal dependencies, single-file storage, and simple deterministic checks when they are enough. Most of my day-to-day work is in private repos; I share the pieces that seem useful on their own.
 
-> **Before:** Our solution streamlines your workflow.  
-> **After:** Drop a folder of drafts into the terminal and check them all at once.
-
-[Read the docs](https://github.com/teddyloco/unslop-text#readme) · [Follow @teddyxloco on X](https://x.com/teddyxloco)
+Best reached on [X (@teddyxloco)](https://x.com/teddyxloco).
