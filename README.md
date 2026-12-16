@@ -1,20 +1,14 @@
 # Teddy Loco
 
-I build [AgentSea](https://agentsea.vn) for small businesses in Vietnam and maintain [unslop-text](https://github.com/teddyloco/unslop-text), a Python tool for writers.
+I build open-source tools for people who write in English and Vietnamese.
 
-## A quick test for a sales agent
+### [unslop-text](https://github.com/teddyloco/unslop-text)
 
-> Shop ơi, mai giao kịp không?  
-> Can you deliver by tomorrow?
+A Python tool that flags generic phrasing across 9 writing genres. It runs locally without external dependencies.
 
-At 10 p.m., a confident “yes” could cost the shop a customer. I’d rather hear one short question first:
+Here’s the kind of edit I like:
 
-> Mình giao tới quận nào ạ?  
-> Which district are we delivering to?
+> **Before:** Our solution streamlines your workflow.  
+> **After:** Drop a folder of drafts into the terminal and check them all at once.
 
-| Project | What it does |
-| --- | --- |
-| [AgentSea](https://agentsea.vn) | Answers customer questions 24/7 and takes orders on Zalo, Telegram and the web. |
-| [unslop-text](https://github.com/teddyloco/unslop-text) | Flags generic phrasing in Vietnamese and English. Runs locally with no external dependencies. |
-
-[Follow @teddyxloco on X](https://x.com/teddyxloco)
+[Read the docs](https://github.com/teddyloco/unslop-text#readme) · [Follow @teddyxloco on X](https://x.com/teddyxloco)
