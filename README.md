@@ -12,7 +12,6 @@ I'm an independent founder building small, inspectable tools for AI agents. Most
 | :--- | :--- | :--- |
 | [**deepsea-agent-memory**](https://github.com/teddyloco/deepsea-agent-memory) | Encrypted, single-file SQLite memory with signed citations and hybrid recall. | [npm](https://www.npmjs.com/package/deepsea-memory) · Apache-2.0 |
 | [**vibe-design-harness**](https://github.com/teddyloco/vibe-design-harness) | Offline UI/UX linter and design-check toolkit with CLI and MCP support. | [npm](https://www.npmjs.com/package/vibe-design-harness) · MIT |
-| [**unslop-text**](https://github.com/teddyloco/unslop-text) | Zero-dependency Python linter for spotting generic AI phrasing in Vietnamese and English. | Source · Apache-2.0 |
 
 I prefer single-file storage, deterministic checks, and zero runtime dependencies where possible. Much of this code came from bugs I hit while running my own agents.
 
